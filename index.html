@@ -1,23 +1,22 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="en" dir="ltr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 
-    <meta name="description"
-        content="Erfan — Software Engineering student and aspiring Full-Stack Developer exploring web development, programming, and cybersecurity.">
+    <meta name="description" id="page-description"
+        content="Erfanullah Esmati | Cybersecurity Specialist focused on Blue Team, SOC Operations, and Network Security.">
 
     <meta name="keywords"
-        content="Erfan, Software Engineering, Frontend Developer, Web Developer, JavaScript, C++, Python, Cybersecurity">
+        content="Erfanullah Esmati, Cybersecurity, Blue Team, SOC Analyst, Network Security, Nmap, Wireshark, Linux">
 
-    <meta name="author" content="Erfan_dev">
+    <meta name="author" content="Erfanullah Esmati">
 
-    <meta property="og:title" content="Erfan | Full Stack Developer">
-    <meta property="og:description" content="Full-Stack Developer building real-world web applications while developing strong skills in programming, networking, and cybersecurity.
-">
+    <meta property="og:title" content="Erfanullah Esmati | Cybersecurity">
+    <meta property="og:description" id="og-description" content="Cybersecurity | Blue Team & SOC | Network Security">
     <meta property="og:type" content="website">
 
     <!-- Google Font -->
@@ -30,7 +29,7 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <title>Erfan | Full Stack Developer</title>
+    <title>Erfanullah Esmati | Cybersecurity Analyst</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -39,10 +38,6 @@
 
 <body>
 
-
-    <!-- =========================
-     Background
-========================== -->
 
     <div class="background">
         <div class="gradient-orb orb-1"></div>
@@ -61,34 +56,51 @@
         <nav class="navbar">
 
             <a href="#home" class="logo">
-                Erfan<span>.Dev</span>
+                Erfan<span>.Sec</span>
             </a>
 
             <ul class="nav-links">
 
                 <li>
-                    <a href="#home" class="active">Home</a>
+                    <a href="#home" class="active" data-i18n="nav.home">Home</a>
                 </li>
 
                 <li>
-                    <a href="#about">About</a>
+                    <a href="#about" data-i18n="nav.about">About</a>
                 </li>
 
                 <li>
-                    <a href="#skills">Skills</a>
+                    <a href="#skills" data-i18n="nav.skills">Skills</a>
                 </li>
 
                 <li>
-                    <a href="#projects">Projects</a>
+                    <a href="#projects" data-i18n="nav.projects">Projects</a>
                 </li>
 
                 <li>
-                    <a href="#contact">Contact</a>
+                    <a href="#contact" data-i18n="nav.contact">Contact</a>
                 </li>
 
             </ul>
 
-            <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu">
+            <div class="nav-controls" aria-label="Appearance settings" data-i18n-aria="nav.appearance">
+                <button class="appearance-btn theme-toggle" id="theme-toggle" type="button"
+                    aria-label="Switch to light mode" title="Switch to light mode">
+                    <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                </button>
+                <button class="appearance-btn accent-toggle" id="accent-toggle" type="button"
+                    aria-label="Switch accent color to green" title="Accent color: blue">
+                    <span class="accent-dot" aria-hidden="true"></span>
+                    <span class="accent-name" aria-hidden="true">Blue</span>
+                </button>
+                <select class="appearance-btn language-toggle" id="language-toggle" aria-label="Language">
+                    <option value="en">English</option>
+                    <option value="fa-AF">دری</option>
+                    <option value="ps-AF">پښتو</option>
+                </select>
+            </div>
+
+            <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu" data-i18n-aria="nav.menu">
                 <i class="fa-solid fa-bars"></i>
             </button>
 
@@ -109,40 +121,39 @@
 
                 <div class="status-badge">
                     <span class="status-dot"></span>
-                    Currently learning & building
+                    <span data-i18n="hero.status">Focused on Cybersecurity</span>
                 </div>
 
                 <p class="greeting">
-                    Hello, I'm
+                    <span data-i18n="hero.greeting">Hello, I'm</span>
                 </p>
 
                 <h1>
-                    Erfan<span>.</span>
+                    Erfanullah<span>.</span>
                 </h1>
 
                 <h2>
-                    Full Stack Developer
+                    <span data-i18n="hero.title">Aspiring Cybersecurity Specialist</span>
                 </h2>
 
-
-
-                <p class="hero-text">
-                    I'm currently learning
-                    <strong>HTML, CSS, JavaScript, C++, Python</strong>
-                    and <strong>Cybersecurity fundamentals</strong>
-                    while building real-world projects and improving my development skills.
+                <p class="hero-text" data-i18n-html="hero.description">
+                    Focused on <strong>Blue Team operations, SOC analysis,
+                        and Network Security</strong>. Working with tools and
+                    technologies such as <strong>Linux, Nmap, Wireshark,
+                        and Python</strong> to explore security monitoring,
+                    network analysis, and threat detection.
                 </p>
 
                 <div class="hero-buttons">
 
                     <a href="#projects" class="btn primary-btn">
                         <i class="fa-solid fa-code"></i>
-                        View My Projects
+                        <span data-i18n="hero.projects">View My Projects</span>
                     </a>
 
                     <a href="#contact" class="btn secondary-btn">
                         <i class="fa-regular fa-paper-plane"></i>
-                        Let's Connect
+                        <span data-i18n="hero.connect">Let's Connect</span>
                     </a>
 
                 </div>
@@ -163,7 +174,7 @@
 
                     </a>
 
-                    <a href="https://www.instagram.com/erfan_codes" target="_blank" rel="noopener noreferrer"
+                    <a href="https://www.instagram.com/erfanesmati_" target="_blank" rel="noopener noreferrer"
                         aria-label="Instagram">
 
                         <i class="fa-brands fa-instagram"></i>
@@ -179,18 +190,6 @@
 
             <div class="hero-visual">
 
-                <div class="hero-glow"></div>
-
-                <div class="floating-card card-top">
-                    <i class="fa-solid fa-code"></i>
-                    <span>Build</span>
-                </div>
-
-                <div class="floating-card card-bottom">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <span>Secure</span>
-                </div>
-
                 <div class="profile-container">
 
                     <div class="profile-ring ring-1"></div>
@@ -198,20 +197,8 @@
 
                     <div class="profile-glass">
 
-                        <img src="imgprof.png" alt="Erfan">
+                        <img src="imgprof.png" alt="Erfan" data-i18n-alt="image.erfan">
 
-                    </div>
-
-                    <div class="tech-orbit orbit-1">
-                        <i class="fa-brands fa-js"></i>
-                    </div>
-
-                    <div class="tech-orbit orbit-2">
-                        <i class="fa-brands fa-python"></i>
-                    </div>
-
-                    <div class="tech-orbit orbit-3">
-                        <i class="fa-solid fa-shield-halved"></i>
                     </div>
 
                 </div>
@@ -231,11 +218,11 @@
 
                 <div class="image-glass">
 
-                    <img src="aboutme.jpg" alt="Erfan working on software development">
+                    <img src="aboutme.jpg" alt="Erfan working on software development" data-i18n-alt="image.about">
 
                     <div class="experience-badge">
                         <i class="fa-solid fa-laptop-code"></i>
-                        <span>Always Learning</span>
+                        <span data-i18n="about.learning">Always Learning</span>
                     </div>
 
                 </div>
@@ -247,43 +234,46 @@
 
                 <div class="section-label">
                     <span>01</span>
-                    ABOUT ME
+                    <span data-i18n="about.label">ABOUT ME</span>
                 </div>
 
-                <h2>
-                    Turning ideas into
-                    <span>real projects.</span>
+                <h2 data-i18n-html="about.heading">
+                    Securing systems.
+                    <span>Understanding threats.</span>
                 </h2>
 
-                <p>
-                    I'm a Software Engineering student passionate about
-                    technology, web development, programming, and cybersecurity.
-                    I enjoy learning by building real projects rather than
-                    only studying theory.
+                <p data-i18n="about.paragraph1">
+                    I'm Erfanullah Esmati, focused on cybersecurity with an
+                    interest in Blue Team operations, Security Operations Center
+                    (SOC), and Network Security. My Software Engineering
+                    background gives me a strong foundation in programming,
+                    computer systems, and problem-solving.
                 </p>
 
-                <p>
-                    Right now, I'm strengthening my foundations in
-                    <strong>HTML, CSS, JavaScript, C++, Python, networking,
-                        and cybersecurity</strong>, while working toward becoming
-                    a professional full-stack developer.
+                <p data-i18n-html="about.paragraph2">
+                    My technical interests include
+                    <strong>Linux, Nmap, Wireshark, Python, network analysis,
+                        security monitoring, and threat detection</strong>.
+                    I focus on developing practical security skills and
+                    understanding how to identify, analyze, and respond to
+                    potential security threats.
                 </p>
 
                 <div class="about-highlights">
 
                     <div>
-                        <i class="fa-solid fa-graduation-cap"></i>
-                        <span>Software Engineering</span>
-                    </div>
-
-                    <div>
-                        <i class="fa-solid fa-laptop-code"></i>
-                        <span>Web Development</span>
-                    </div>
-
-                    <div>
                         <i class="fa-solid fa-shield-halved"></i>
-                        <span>Cybersecurity</span>
+                        <span data-i18n="about.cybersecurity">Cybersecurity</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-network-wired"></i>
+                        <span data-i18n="about.network">Network Security</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-eye"></i>
+                        <span data-i18n="about.blueTeam">Blue Team & SOC</span>
                     </div>
 
                 </div>
@@ -292,10 +282,9 @@
 
         </section>
 
-
         <!-- =========================
-         SKILLS
-    ========================== -->
+     SKILLS
+========================== -->
 
         <section class="skills section" id="skills">
 
@@ -303,76 +292,74 @@
 
                 <div class="section-label">
                     <span>02</span>
-                    MY TOOLKIT
+                    <span data-i18n="skills.label">TECHNICAL SKILLS</span>
                 </div>
 
-                <h2>
-                    Technologies I'm
-                    <span>learning & using.</span>
+                <h2 data-i18n-html="skills.heading">
+                    Security tools &
+                    <span>technologies.</span>
                 </h2>
 
-                <p>
-                    A growing collection of technologies I'm using to build
-                    projects and strengthen my technical foundation.
+                <p data-i18n="skills.description">
+                    Technical knowledge and tools focused on cybersecurity,
+                    network analysis, system administration, and programming.
                 </p>
 
             </div>
 
-
             <div class="skills-container">
 
                 <div class="skill-card">
-                    <i class="fa-brands fa-html5"></i>
-                    <h3>HTML5</h3>
-                    <span>Frontend</span>
+                    <i class="fa-brands fa-linux"></i>
+                    <h3>Linux</h3>
+                    <span data-i18n="skills.operatingSystems">Operating Systems</span>
                 </div>
 
                 <div class="skill-card">
-                    <i class="fa-brands fa-css3-alt"></i>
-                    <h3>CSS3</h3>
-                    <span>Frontend</span>
+                    <i class="fa-solid fa-network-wired"></i>
+                    <h3>Nmap</h3>
+                    <span data-i18n="skills.networkScanning">Network Scanning</span>
                 </div>
 
                 <div class="skill-card">
-                    <i class="fa-brands fa-js"></i>
-                    <h3>JavaScript</h3>
-                    <span>Programming</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-code"></i>
-                    <h3>C++</h3>
-                    <span>Programming</span>
+                    <i class="fa-solid fa-wave-square"></i>
+                    <h3>Wireshark</h3>
+                    <span data-i18n="skills.packetAnalysis">Packet Analysis</span>
                 </div>
 
                 <div class="skill-card">
                     <i class="fa-brands fa-python"></i>
                     <h3>Python</h3>
-                    <span>Programming</span>
+                    <span data-i18n="skills.programming">Programming</span>
                 </div>
 
                 <div class="skill-card">
-                    <i class="fa-brands fa-git-alt"></i>
-                    <h3>Git</h3>
-                    <span>Version Control</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-github"></i>
-                    <h3>GitHub</h3>
-                    <span>Repositories</span>
+                    <i class="fa-solid fa-code"></i>
+                    <h3>C++</h3>
+                    <span data-i18n="skills.programming">Programming</span>
                 </div>
 
                 <div class="skill-card">
                     <i class="fa-solid fa-shield-halved"></i>
                     <h3>Cybersecurity</h3>
-                    <span>Fundamentals</span>
+                    <span data-i18n="skills.securityFundamentals">Security Fundamentals</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fa-solid fa-network-wired"></i>
+                    <h3>Networking</h3>
+                    <span data-i18n="skills.networkFundamentals">Network Fundamentals</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fa-brands fa-git-alt"></i>
+                    <h3>Git & GitHub</h3>
+                    <span data-i18n="skills.versionControl">Version Control</span>
                 </div>
 
             </div>
 
         </section>
-
 
         <!-- =========================
          PROJECTS
@@ -384,21 +371,20 @@
 
                 <div class="section-label">
                     <span>03</span>
-                    MY WORK
+                    <span data-i18n="projects.label">SECURITY PROJECTS</span>
                 </div>
 
-                <h2>
-                    Projects I've
-                    <span>built.</span>
+                <h2 data-i18n-html="projects.heading">
+                    Practical work &
+                    <span>security projects.</span>
                 </h2>
 
-                <p>
-                    Real projects I'm building while learning and improving
-                    my development skills.
+                <p data-i18n="projects.description">
+                    Projects focused on cybersecurity, network analysis,
+                    security monitoring, and practical problem-solving.
                 </p>
 
             </div>
-
 
             <!-- JavaScript will generate project cards here -->
 
@@ -406,10 +392,9 @@
 
         </section>
 
-
         <!-- =========================
-         LEARNING JOURNEY
-    ========================== -->
+     CYBERSECURITY FOCUS
+========================== -->
 
         <section class="journey section">
 
@@ -417,54 +402,22 @@
 
                 <div class="section-label">
                     <span>04</span>
-                    MY JOURNEY
+                    <span data-i18n="focus.label">AREAS OF FOCUS</span>
                 </div>
 
-                <h2>
-                    Learning today.
-                    <span>Building tomorrow.</span>
+                <h2 data-i18n-html="focus.heading">
+                    Focused on
+                    <span>defensive security.</span>
                 </h2>
 
-                <p>
-                    My current direction as I continue growing as a developer.
+                <p data-i18n="focus.description">
+                    Key areas of cybersecurity that shape my technical
+                    interests and professional direction.
                 </p>
 
             </div>
 
-
             <div class="journey-container">
-
-                <div class="journey-card">
-
-                    <div class="journey-icon">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-
-                    <h3>Frontend Development</h3>
-
-                    <p>
-                        Building responsive and modern websites with
-                        HTML, CSS and JavaScript.
-                    </p>
-
-                </div>
-
-
-                <div class="journey-card">
-
-                    <div class="journey-icon">
-                        <i class="fa-solid fa-terminal"></i>
-                    </div>
-
-                    <h3>Programming</h3>
-
-                    <p>
-                        Strengthening programming fundamentals through
-                        C++ and Python.
-                    </p>
-
-                </div>
-
 
                 <div class="journey-card">
 
@@ -472,27 +425,56 @@
                         <i class="fa-solid fa-shield-halved"></i>
                     </div>
 
-                    <h3>Cybersecurity</h3>
+                    <h3 data-i18n="focus.blueTeamTitle">Blue Team Operations</h3>
 
-                    <p>
-                        Building a strong foundation in networking,
-                        operating systems and defensive security.
+                    <p data-i18n="focus.blueTeamDescription">
+                        Understanding defensive security practices,
+                        monitoring systems, and identifying suspicious activity.
                     </p>
 
                 </div>
 
+                <div class="journey-card">
+
+                    <div class="journey-icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+
+                    <h3 data-i18n="focus.socTitle">SOC & Threat Detection</h3>
+
+                    <p data-i18n="focus.socDescription">
+                        Exploring security monitoring, log analysis,
+                        threat identification, and incident response.
+                    </p>
+
+                </div>
 
                 <div class="journey-card">
 
                     <div class="journey-icon">
-                        <i class="fa-solid fa-layer-group"></i>
+                        <i class="fa-solid fa-network-wired"></i>
                     </div>
 
-                    <h3>Full-Stack Development</h3>
+                    <h3 data-i18n="focus.networkTitle">Network Security</h3>
 
-                    <p>
-                        Working toward backend development and eventually
-                        becoming a full-stack developer.
+                    <p data-i18n="focus.networkDescription">
+                        Analyzing network traffic, understanding network
+                        protocols, and identifying potential vulnerabilities.
+                    </p>
+
+                </div>
+
+                <div class="journey-card">
+
+                    <div class="journey-icon">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+
+                    <h3 data-i18n="focus.systemTitle">System Security</h3>
+
+                    <p data-i18n="focus.systemDescription">
+                        Working with Linux environments, system administration,
+                        access controls, and operating system security.
                     </p>
 
                 </div>
@@ -501,10 +483,9 @@
 
         </section>
 
-
         <!-- =========================
-         CONTACT
-    ========================== -->
+     CONTACT
+========================== -->
 
         <section class="contact section" id="contact">
 
@@ -512,21 +493,21 @@
 
                 <div class="section-label">
                     <span>05</span>
-                    GET IN TOUCH
+                    <span data-i18n="contact.label">CONTACT</span>
                 </div>
 
-                <h2>
-                    Let's build something
-                    <span>great.</span>
+                <h2 data-i18n-html="contact.heading">
+                    Let's connect on
+                    <span>cybersecurity.</span>
                 </h2>
 
-                <p>
-                    Have an idea, project, or simply want to connect?
-                    Feel free to reach out.
+                <p data-i18n="contact.description">
+                    Interested in cybersecurity, Blue Team operations, or
+                    network security? Feel free to connect, share ideas,
+                    or discuss professional opportunities.
                 </p>
 
             </div>
-
 
             <div class="contact-container">
 
@@ -535,28 +516,24 @@
                     <i class="fa-brands fa-whatsapp"></i>
 
                     <div>
-                        <span>Message me</span>
+                        <span data-i18n="contact.message">Message me</span>
                         <h3>WhatsApp</h3>
                     </div>
 
                     <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-
                 </a>
-
 
                 <a href="mailto:erfanesmati1@gmail.com" class="contact-card">
 
                     <i class="fa-solid fa-envelope"></i>
 
                     <div>
-                        <span>Send an email</span>
+                        <span data-i18n="contact.email">Send an email</span>
                         <h3>Email</h3>
                     </div>
 
                     <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-
                 </a>
-
 
                 <a href="https://linkedin.com/in/erfanesmati1" target="_blank" rel="noopener noreferrer"
                     class="contact-card">
@@ -564,14 +541,12 @@
                     <i class="fa-brands fa-linkedin"></i>
 
                     <div>
-                        <span>Connect with me</span>
+                        <span data-i18n="contact.linkedin">Connect with me</span>
                         <h3>LinkedIn</h3>
                     </div>
 
                     <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-
                 </a>
-
 
                 <a href="https://github.com/erfanesmati1" target="_blank" rel="noopener noreferrer"
                     class="contact-card">
@@ -579,12 +554,11 @@
                     <i class="fa-brands fa-github"></i>
 
                     <div>
-                        <span>Explore my code</span>
+                        <span data-i18n="contact.github">Explore my code</span>
                         <h3>GitHub</h3>
                     </div>
 
                     <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-
                 </a>
 
             </div>
@@ -603,11 +577,11 @@
         <div class="footer-content">
 
             <a href="#home" class="logo">
-                Erfan<span>.Dev</span>
+                Erfan<span>.Sec</span>
             </a>
 
             <p>
-                Building. Learning. Improving. One project at a time.
+                <span data-i18n="footer.tagline">Blue Team | SOC Operations | Network Security</span>
             </p>
 
             <div class="footer-socials">
@@ -620,7 +594,7 @@
                     <i class="fa-brands fa-linkedin"></i>
                 </a>
 
-                <a href="https://www.instagram.com/erfan_codes" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.instagram.com/erfanesmati_" target="_blank" rel="noopener noreferrer">
                     <i class="fa-brands fa-instagram"></i>
                 </a>
 
@@ -630,8 +604,8 @@
 
             </div>
 
-            <p class="copyright">
-                © 2026 Erfan.Dev All Rights Reserved.
+            <p class="copyright" data-i18n="footer.copyright">
+                © 2026 Erfan.Sec All Rights Reserved.
             </p>
 
         </div>
@@ -641,7 +615,7 @@
 
     <!-- Scroll To Top -->
 
-    <button id="scroll-top" aria-label="Scroll to top">
+    <button id="scroll-top" aria-label="Scroll to top" data-i18n-aria="nav.scrollTop">
         <i class="fa-solid fa-arrow-up"></i>
     </button>
 

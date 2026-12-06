@@ -107,6 +107,64 @@ const projects = [
 
 ];
 
+/* =========================================
+   THEME AND ACCENT CONTROLS
+========================================= */
+
+const root = document.documentElement;
+const themeToggle = document.getElementById("theme-toggle");
+const accentToggle = document.getElementById("accent-toggle");
+
+function savePreference(key, value) {
+    try {
+        localStorage.setItem(key, value);
+    } catch (error) {
+        // Appearance remains usable for this visit if storage is unavailable.
+    }
+}
+
+function syncAppearanceControls() {
+    const theme = root.dataset.theme === "light" ? "light" : "dark";
+    const accent = root.dataset.accent === "green" ? "green" : "blue";
+
+    if (themeToggle) {
+        const icon = themeToggle.querySelector("i");
+        const nextTheme = theme === "dark" ? "light" : "dark";
+        themeToggle.setAttribute("aria-label", `Switch to ${nextTheme} mode`);
+        themeToggle.title = `Switch to ${nextTheme} mode`;
+        if (icon) {
+            icon.classList.toggle("fa-sun", theme === "dark");
+            icon.classList.toggle("fa-moon", theme === "light");
+        }
+    }
+
+    if (accentToggle) {
+        const nextAccent = accent === "blue" ? "green" : "blue";
+        const accentName = accent[0].toUpperCase() + accent.slice(1);
+        accentToggle.setAttribute("aria-label", `Switch accent color to ${nextAccent}`);
+        accentToggle.title = `Accent color: ${accentName}`;
+        const label = accentToggle.querySelector(".accent-name");
+        if (label) label.textContent = accentName;
+    }
+}
+
+if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+        savePreference("portfolio-theme", root.dataset.theme);
+        syncAppearanceControls();
+    });
+}
+
+if (accentToggle) {
+    accentToggle.addEventListener("click", () => {
+        root.dataset.accent = root.dataset.accent === "green" ? "blue" : "green";
+        savePreference("portfolio-accent", root.dataset.accent);
+        syncAppearanceControls();
+    });
+}
+
+syncAppearanceControls();
 
 /* =========================================
    LOAD PROJECTS
